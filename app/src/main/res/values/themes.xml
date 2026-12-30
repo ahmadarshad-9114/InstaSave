@@ -1,0 +1,27 @@
+<resources>
+    <style name="Base.Theme.InstaSave" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/ink</item>
+        <item name="android:fontFamily">@font/inter_variable</item>
+        <item name="fontFamily">@font/inter_variable</item>
+        <item name="colorPrimary">@color/rose</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSurface">#1C1C24</item>
+        <item name="android:colorAccent">@color/rose</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Theme.InstaSave" parent="Base.Theme.InstaSave" />
+
+    <style name="Theme.InstaSave.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/ink</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash</item>
+        <item name="postSplashScreenTheme">@style/Theme.InstaSave</item>
+    </style>
+
+    <style name="Heading">
+        <item name="android:fontFamily">@font/manrope_variable</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:letterSpacing">-0.035</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+</resources>

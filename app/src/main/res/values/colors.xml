@@ -1,0 +1,8 @@
+<resources>
+    <color name="ink">#090A0E</color>
+    <color name="white">#FAFAFB</color>
+    <color name="muted">#B4B4C1</color>
+    <color name="rose">#FF4057</color>
+    <color name="error_text">#FF9CA8</color>
+    <color name="success_text">#95E9C2</color>
+</resources>

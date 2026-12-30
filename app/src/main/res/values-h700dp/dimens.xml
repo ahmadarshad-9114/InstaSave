@@ -1,0 +1,4 @@
+<resources>
+    <dimen name="hero_height">204dp</dimen>
+    <dimen name="panel_gap">24dp</dimen>
+</resources>

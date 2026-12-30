@@ -1,0 +1,16 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/ink" />
+    <item>
+        <shape>
+            <gradient android:type="radial" android:centerX="0.5" android:centerY="0.205"
+                android:gradientRadius="300dp" android:startColor="#73A60627"
+                android:centerColor="#324F0A1F" android:endColor="#00210111"/>
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <gradient android:type="radial" android:centerX="0.95" android:centerY="0.7"
+                android:gradientRadius="255dp" android:startColor="#2B471839" android:endColor="#00251233" />
+        </shape>
+    </item>
+</layer-list>
