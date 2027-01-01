@@ -89,7 +89,8 @@ class MainActivity : AppCompatActivity() {
             insets
         }
         ui.brand.text = SpannableString(getString(R.string.app_name)).apply {
-            setSpan(ForegroundColorSpan(getColor(R.color.rose)), 5, length, 0)
+            val saveStart = lastIndexOf("Save")
+            if (saveStart >= 0) setSpan(ForegroundColorSpan(getColor(R.color.rose)), saveStart, length, 0)
         }
         if (Build.VERSION.SDK_INT >= 28) {
             listOf(ui.brand, ui.headline).forEach { it.typeface = Typeface.create(it.typeface, 800, false) }

@@ -1,7 +1,7 @@
 <resources>
-    <string name="app_name">InstaSave</string>
+    <string name="app_name">MiracleSave</string>
     <string name="headline">Video downloader</string>
-    <string name="subhead">Paste a link or share a video to InstaSave.</string>
+    <string name="subhead">Paste a link or share a video to MiracleSave.</string>
     <string name="platforms">TikTok, Instagram, YouTube and Facebook</string>
     <string name="link_hint">Paste video link</string>
     <string name="paste">Paste</string>
@@ -20,8 +20,8 @@
     <string name="share">Share %1$s</string>
     <string name="more">Show more</string>
     <string name="less">Show less</string>
-    <string name="help">How to use InstaSave</string>
-    <string name="instructions">Copy a public video link from TikTok, Instagram, Facebook or YouTube. Tap Paste, choose a quality and tap Download video.\n\nYou can also choose InstaSave in the Share menu.\n\nLook in your gallery under Movies/InstaSave. Some sites restrict downloads or require sign-in. Only save videos you own or have permission to download.</string>
+    <string name="help">How to use MiracleSave</string>
+    <string name="instructions">Copy a public video link from TikTok, Instagram, Facebook or YouTube. Tap Paste, choose a quality and tap Download video.\n\nYou can also choose MiracleSave in the Share menu.\n\nLook in your gallery under Movies/InstaSave. Some sites restrict downloads or require sign-in. Only save videos you own or have permission to download.</string>
     <string name="got_it">Got it</string>
     <string name="channel">Video downloads</string>
     <string name="preparing">Finding video…</string>
@@ -34,7 +34,7 @@
     <string name="bad_link">Use a public TikTok, Instagram, Facebook or YouTube video link.</string>
     <string name="empty_clipboard">Copy a video link first, then tap Paste.</string>
     <string name="restricted">This site requires sign-in or blocked the request. Try a different public video.</string>
-    <string name="cannot_start">Couldn’t start the download. Open InstaSave and try again.</string>
+    <string name="cannot_start">Couldn’t start the download. Open MiracleSave and try again.</string>
     <string name="video_unavailable">This video couldn’t be downloaded. Check that it plays publicly or try a different link.</string>
     <string name="check_connection">Check your internet connection and try again.</string>
     <string name="full_storage">Free up space on your phone and try again.</string>
@@ -42,7 +42,7 @@
     <string name="cannot_open">Couldn’t open the file. Check your gallery or install a video player.</string>
     <string name="library_error">Couldn’t load recent videos. Check your gallery.</string>
     <string name="storage_title">Save to your gallery</string>
-    <string name="storage_text">On this Android version, InstaSave needs storage access to save videos to Movies/InstaSave.</string>
+    <string name="storage_text">On this Android version, MiracleSave needs storage access to save videos to Movies/InstaSave.</string>
     <string name="continue_label">Continue</string>
     <string name="settings">Open settings</string>
 </resources>

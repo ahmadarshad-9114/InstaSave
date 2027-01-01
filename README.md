@@ -1,6 +1,8 @@
-# InstaSave
+# MiracleSave
 
-InstaSave accepts public video links from TikTok, Facebook, Instagram and YouTube. Paste a link, or choose **Share → InstaSave** in the source app. Check the quality and tap **Download video** to start. Only download content you own or have permission to save.
+This repository retains the name `InstaSave`.
+
+MiracleSave accepts public video links from TikTok, Facebook, Instagram and YouTube. Paste a link, or choose **Share → MiracleSave** in the source app. Check the quality and tap **Download video** to start. Only download content you own or have permission to save.
 
 **Best available** asks for the highest available resolution. 1080p, 720p and 480p are preferences. A site may offer only one rendition. Separate video and audio streams are merged on-device without upscaling. The source determines the resolution, container and codec.
 
